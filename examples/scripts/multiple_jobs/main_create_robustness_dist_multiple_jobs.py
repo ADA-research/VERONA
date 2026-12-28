@@ -153,7 +153,7 @@ def create_distribution(
 
 def main():
     timeout = 360
-    epsilon_list = np.arange(0.0039, 0.2, 0.0039)
+    epsilon_list = np.arange(1/255, 0.2, 1/255)
 
     experiment_repository_path = Path("../example_experiment")
     network_folder = Path("../example_experiment/data/networks")
